@@ -1,0 +1,353 @@
+:root {
+      --luxe-yellow: #f2be00;
+    }
+body {
+      font-family: "Inter", sans-serif;
+      background-color: #f8f9fa;
+   }
+    /* NAVBAR BASE */
+    .navbar-luxe {
+      background-color: var(--luxe-yellow);
+      padding: 0.45rem 0;
+      
+    }
+    
+
+    /* LOGO – Martel */
+    .navbar-brand {
+      font-family: "Martel", serif;
+      font-weight: 900;
+      font-size: 1.6rem;
+      letter-spacing: 1px;
+      color: #ffffff!important;
+    font-style: italic;
+    margin-left: 50px;
+    }
+
+    /* SEARCH */
+    .navbar-search input {
+      font-family: "Inter", sans-serif;
+      font-size: 0.8rem;
+      border-radius: 999px;
+      border: 1px solid #e3e3e3;
+      padding: 0.3rem 0.9rem;
+      min-width: 190px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+      margin-left: 20px;
+    }
+
+    /* MENU LINKS – Inter */
+    .navbar-nav .nav-link {
+      font-family: "Inter", sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: #fcf2f2;
+      margin-left: 0.8rem;
+      margin-right: 30px;
+    }
+
+    .navbar-nav .nav-link.active {
+      font-weight: 700;
+    }
+
+    .navbar-nav .nav-link:hover {
+      text-decoration: none;
+      color: #000000;
+    }
+
+    /* ICONS */
+    .navbar-nav .bi {
+      font-size: 1.3rem;
+      font-weight: 700;
+    }
+
+    /* Toggler icon color (black lines) */
+    .navbar-toggler {
+      border: none;
+      padding: 0.2rem 0.4rem;
+    }
+
+    .navbar-toggler-icon {
+      background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='black' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    }
+
+    @media (max-width: 991.98px) {
+      .navbar-search {
+        display: none; /* hide search bar on smaller screens */
+      }
+    }
+    :root {
+      --luxe-yellow: #f2be00;
+    }
+
+    .hero-banner {
+      border-top: 2px solid var(--luxe-yellow);
+      background-color: #f6f6f6;
+      background-image: url("handbagimages/aboutimages/about2.jpg"); /* faint sketch background (optional) */
+      background-repeat: no-repeat;
+      background-position: left center;
+      background-size: cover;
+      padding: 3rem 1rem;
+    }
+
+    .hero-heading {
+      font-family: "Martel", serif;
+      font-weight: 700;
+      font-size: clamp(2.3rem, 4vw, 3rem);
+      line-height: 1.2;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-text {
+      font-family: "Inter", sans-serif;
+      font-size: 0.98rem;
+      color: #0c0c0c;
+      max-width: 360px;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-sale {
+      font-family: "Inter", sans-serif;
+      font-size: 1.1rem;
+      font-weight: 500;
+      margin-bottom: 1.5rem;
+      margin-left: 50px;
+    }
+
+    .btn-hero {
+      background-color: var(--luxe-yellow)!important;
+      color: hsl(0, 0%, 100%)!important;
+      border-radius: 999px;
+      padding: 0.65rem 1.9rem;
+      font-family: "Inter", sans-serif;
+      font-weight: 700;
+      border: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      margin-left: 70px;
+    }
+
+    .btn-hero:hover {
+      filter: brightness(0.95);
+      color: #000;
+    }
+
+    .hero-image img {
+      max-width: 150%;
+      height: auto;
+      display: block;
+    }
+
+    @media (max-width: 767.98px) {
+      .hero-banner {
+        text-align: center;
+      }
+      .hero-text,
+      .hero-sale {
+        margin-left: auto;
+        margin-right: auto;
+      }
+    }
+
+    #extraContent {
+  transition: all 0.3s ease;
+}
+.about-title {
+  font-family: "Martel", serif;
+  font-weight: 600;
+  font-size: 2rem;
+  text-align: center;
+  position: relative;
+  display: inline-block;
+  margin: 0 auto 20px;
+  margin-left: 160px;
+  text-decoration: underline 2px solid;
+}
+.about-title p {
+  font-size: 1.5rem;
+}
+.btn-dark {
+  margin-left: 150px;
+}
+.testimonial-card {
+  position: relative;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(72, 66, 66, 0.08);
+  padding: 2.5rem 1.8rem 1.6rem; /* extra top padding for avatar overlap */
+  margin-top: 20px;
+}
+
+.testimonial-avatar {
+  position: absolute;
+  top: -32px;
+  left: 24px;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid #ffffff;        /* white border around circle */
+  background: #fff;
+}
+/* SUBSCRIBE SECTION */
+    .subscribe-section {
+      margin: 4rem 0 4.5rem;
+    }
+
+    .subscribe-card {
+      border-radius: 1.5rem;
+      overflow: hidden;
+      background-color: #f8f8f8!important;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.04)!important;
+    }
+
+    .subscribe-image {
+      background-image: url("handbagimages/contactimages/contact2.jpg"); /* <-- replace with promo image */
+      background-size: cover;
+      background-position: center;
+      min-height: 460px;
+    }
+
+    .subscribe-content {
+      padding: 2.5rem 2rem;
+    }
+
+    .subscribe-title {
+      font-size: 1.6rem;
+      font-weight: 700;
+    }
+
+    .subscribe-title span {
+      display: block;
+    }
+
+    /* Wrapper */
+.subscribe-wrapper {
+  width: 100%;
+  max-width: 100%;
+  position: relative;
+}
+
+/* Input field */
+.subscribe-input {
+  height: 52px;
+  border-radius: 20px;
+  padding-left: 20px;
+  padding-right: 140px; /* space for button */
+  font-family: 'Inter', sans-serif;
+  background: #ffffff !important;
+  border: 1px solid #ddd!important;
+  box-shadow: #c0bbbb!important;
+}
+
+/* Button inside input */
+.subscribe-btn {
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  transform: translateY(-50%);
+  height: 42px;
+  border-radius: 35px;
+  background: #f2be00!important;
+  color: #f6efef!important;
+  font-weight: 600;
+  padding: 0 25px;
+  border: none;
+  font-family: 'Inter', sans-serif;
+}
+
+.subscribe-btn:hover {
+  background: #be4b03!important;
+  color: #f3eded!important;
+}
+
+/* Responsive fix */
+@media (max-width: 576px) {
+  .subscribe-input {
+    padding-right: 120px;
+  }
+  .subscribe-btn {
+    padding: 0 18px;
+    height: 40px;
+  }
+}
+.footer-luxe {
+      background-color: #11100d; /* dark brown/black */
+      color: #f5f5f5;
+      font-size: 0.9rem;
+    }
+
+    .footer-luxe .brand {
+      font-family: "Georgia", "Times New Roman", serif;
+      font-style: italic;
+      font-weight: 700;
+      font-size: 2rem;
+      color: #f7b500; /* golden yellow */
+      letter-spacing: 0.08em;
+    }
+
+    .footer-luxe p {
+      margin-bottom: 0.4rem;
+    }
+
+    .footer-luxe a {
+      color: #f5f5f5;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .footer-luxe a:hover {
+      text-decoration: underline;
+    }
+
+    .social-icons {
+      margin-top: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .social-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background-color: #0a0a0a;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 0.75rem;
+      color: #11100d;
+      font-size: 1.1rem;
+    }
+
+    .social-icon:last-child {
+      margin-right: 0;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid #2b2418;
+      margin-top: 1.5rem;
+      padding-top: 0.75rem;
+      font-size: 0.8rem;
+      color: #bfb7aa;
+    }
+
+    .footer-bottom a {
+      color: #bfb7aa;
+      text-decoration: none;
+      margin-left: 1.25rem;
+      font-size: 0.8rem;
+    }
+
+    
+    /* Make columns nicely spaced on smaller screens */
+    @media (max-width: 767.98px) {
+      .footer-luxe .nav-columns {
+        margin-top: 2rem;
+      }
+      .footer-bottom {
+        text-align: center;
+      }
+      .footer-bottom .text-end {
+        text-align: center !important;
+        margin-top: 0.5rem;
+      }
+    }

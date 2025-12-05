@@ -1,0 +1,178 @@
+[
+  {
+    "id": 1,
+    "name": "Blue Leather Bag",
+    "image": "handbagimages/jsonimages/json1.jpg",
+    "price": 960,
+    "oldPrice": 1160,
+    "rating": 4.8,
+    "reviews": 65,
+    "material": "Leather",
+    "color": "Blue"
+  },
+  {
+    "id": 2,
+    "name": "Blue Leather Bag",
+    "image": "handbagimages/jsonimages/json2.jpg",
+    "price": 1120,
+    "oldPrice": 1160,
+    "rating": 4.7,
+    "reviews": 65,
+    "material": "Leather",
+    "color": "Blue"
+  },
+  {
+    "id": 3,
+    "name": "Blue Leather Bag",
+    "image": "handbagimages/jsonimages/json3.jpg",
+    "price": 960,
+    "oldPrice": 1160,
+    "rating": 4.5,
+    "reviews": 65,
+    "material": "Leather",
+    "color": "Blue"
+  },
+  {
+    "id": 4,
+    "name": "Blue Leather Bag",
+    "image": "handbagimages/jsonimages/json4.jpg",
+    "price": 1250,
+    "oldPrice": 1400,
+    "rating": 4.9,
+    "reviews": 65,
+    "material": "Leather",
+    "color": "Blue"
+  },
+  {
+    "id": 5,
+    "name": "Brown Handbag",
+    "image": "handbagimages/jsonimages/json5.jpg",
+    "price": 960,
+    "oldPrice": 1160,
+    "rating": 4.2,
+    "reviews": 65,
+    "material": "Fabric",
+    "color": "Brown"
+  },
+  {
+    "id": 6,
+    "name": " Brown Bag",
+    "image": "handbagimages/jsonimages/json6.jpg",
+    "price": 890,
+    "oldPrice": 1160,
+    "rating": 4.3,
+    "reviews": 65,
+    "material": "Canvas",
+    "color": "Brown"
+  },
+  {
+    "id": 7,
+    "name": " Brown Bag",
+    "image": "handbagimages/jsonimages/json7.jpg",
+    "price": 2020,
+    "oldPrice": 5000,
+    "rating": 4.4,
+    "reviews": 52,
+    "material": "Leather",
+    "color": "Brown"
+  },
+  {
+    "id": 8,
+    "name": " Brown Bag",
+    "image": "handbagimages/jsonimages/json8.jpg",
+    "price": 990,
+    "oldPrice": 1250,
+    "rating": 4.6,
+    "reviews": 48,
+    "material": "Leather",
+    "color": "Brown"
+  },
+  {
+    "id": 9,
+    "name": "Black Bag",
+    "image": "handbagimages/jsonimages/json9.jpg",
+    "price": 840,
+    "oldPrice": 1100,
+    "rating": 4.3,
+    "reviews": 40,
+    "material": "Leather",
+    "color": "Black"
+  },
+  {
+    "id": 10,
+    "name": "Black Bag",
+    "image": "handbagimages/jsonimages/json10.jpg",
+    "price": 620,
+    "oldPrice": 890,
+    "rating": 4.1,
+    "reviews": 33,
+    "material": "Fabric",
+    "color": "Black"
+  },
+  {
+    "id": 11,
+    "name": "Gucci duffle bag",
+    "image": "handbagimages/jsonimages/json11.jpg",
+    "price": 730,
+    "oldPrice": 980,
+    "rating": 4.7,
+    "reviews": 57,
+    "material": "Leather",
+    "color": "White"
+  },
+  {
+    "id": 12,
+    "name": "Gucci duffle bag",
+    "image": "handbagimages/jsonimages/json12.jpg",
+    "price": 1150,
+    "oldPrice": 1450,
+    "rating": 4.5,
+    "reviews": 61,
+    "material": "Canvas",
+    "color": "Maroon"
+  },
+  {
+    "id": 13,
+    "name": "Pink Bag",
+    "image": "handbagimages/jsonimages/json13.jpg",
+    "price": 880,
+    "oldPrice": 1150,
+    "rating": 4.4,
+    "reviews": 39,
+    "material": "Canvas",
+    "color": "Pink"
+  },
+  {
+    "id": 14,
+    "name": "Pink Bag",
+    "image": "handbagimages/jsonimages/json14.jpg",
+    "price": 990,
+    "oldPrice": 1290,
+    "rating": 4.6,
+    "reviews": 47,
+    "material": "Leather",
+    "color": "Pink"
+  },
+  {
+    "id": 15,
+    "name": "Beige Shoulder Bag",
+    "image": "handbagimages/jsonimages/json15.jpg",
+    "price": 910,
+    "oldPrice": 1200,
+    "rating": 4.2,
+    "reviews": 36,
+    "material": "Leather",
+    "color": "Beige"
+  },
+  {
+    "id": 16,
+    "name": "Gucci duffle bag",
+    "image": "handbagimages/jsonimages/json16.jpg",
+    "price": 1350,
+    "oldPrice": 1600,
+    "rating": 4.8,
+    "reviews": 72,
+    "material": "Canvas",
+    "color": "Pink"
+  }
+]

@@ -1,0 +1,399 @@
+:root {
+      --luxe-yellow: #f2be00!important;
+    }
+
+    /* NAVBAR BASE */
+    .navbar-luxe {
+      background-color: var(--luxe-yellow);
+      padding: 0.45rem 0;
+      
+    }
+   body {
+      font-family: "Inter", sans-serif;
+      background-color: #f8f9fa;
+   }
+
+    /* LOGO – Martel */
+    .navbar-brand {
+      font-family: "Martel", serif;
+      font-weight: 900;
+      font-size: 1.6rem;
+      letter-spacing: 1px;
+      color: #ffffff!important;
+    font-style: italic!important;
+    margin-left: 50px;
+    }
+
+    /* SEARCH */
+    .navbar-search input {
+      font-family: "Inter", sans-serif;
+      font-size: 0.8rem;
+      border-radius: 999px;
+      border: 1px solid #e3e3e3;
+      padding: 0.3rem 0.9rem;
+      min-width: 190px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+      margin-left: 20px;
+    }
+
+    /* MENU LINKS – Inter */
+    .navbar-nav .nav-link {
+      font-family: "Inter", sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: #fcf2f2;
+      margin-left: 0.8rem;
+      margin-right: 30px;
+    }
+
+    .navbar-nav .nav-link.active {
+      font-weight: 700;
+    }
+
+    .navbar-nav .nav-link:hover {
+      text-decoration: none;
+      color: #000000;
+    }
+
+    /* ICONS */
+    .navbar-nav .bi {
+      font-size: 1.3rem;
+      font-weight: 700;
+    }
+
+    /* Toggler icon color (black lines) */
+    .navbar-toggler {
+      border: none;
+      padding: 0.2rem 0.4rem;
+    }
+
+    .navbar-toggler-icon {
+      background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='black' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    }
+
+    @media (max-width: 991.98px) {
+      .navbar-search {
+        display: none; /* hide search bar on smaller screens */
+      }
+    }
+    .hero-title {
+      font-size: 2.3rem;
+      font-weight: 600;
+      margin-left: 250px;
+    }
+    .hero-subtitle {
+      font-size: 1.2rem;
+      font-weight: 500;
+      margin-left: 200px;
+      color: #141617;
+    }
+    .wishlist-btn.active {
+  color: #e63946!important;
+}
+
+    /* Yellow pill-style dropdowns for filters */
+.filter-select {
+  background-color: #f9b515!important;    /* yellow background */
+  color: #ffffff!important;               /* white text */
+  border-radius: 999px!important;         /* fully rounded */
+  border: none;
+  padding: 0.4rem 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+
+  /* remove default blue outline */
+  box-shadow: none;
+}
+
+/* Make sure the native arrow doesn't look weird */
+.filter-select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+/* Hover / focus state – brighter yellow when "showing dropdown" */
+.filter-select:hover,
+.filter-select:focus {
+  background-color: #ffce32!important;    /* lighter yellow on hover */
+  color: #ffffff;
+  box-shadow: 0 0 0 0.15rem rgba(249, 181, 21, 0.4);
+  outline: none;
+}
+
+/* Options inside the opened dropdown */
+.filter-select option {
+  background-color: #ffffff;    /* dropdown list background white */
+  color: #000000;               /* text black for readability */
+}
+
+    .filter-title {
+      background: #f9b515!important;   ;
+      color: #fff!important;
+      border-radius: 999px!important;
+      padding: 0.4rem 0.9rem;
+      border: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+    }
+    .filter-title span {
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .filter-divider {
+      height: 1px;
+      background: #e3e3e3!important;
+      margin: 1.2rem 0;
+    }
+    .product-card {
+  /* top-left   top-right   bottom-right   bottom-left */
+  border-radius: 78px       1px          78px          1px!important;
+  border: none;
+  box-shadow: 0 10px 32px rgba(0,0,0,0.08);
+  overflow: hidden;
+  background: #fff!important;
+  position: relative;
+  border: 1px solid #3f3d3d !important;
+  box-shadow: 0 10px 32px rgba(35, 33, 33, 0.5);
+  height: 120px;
+  margin-left: 50px;
+}
+    .product-card img {
+      object-fit: contain;
+      padding: 1.2rem 1.2rem 0 1.2rem;
+      max-height: 250px;
+    }
+    .wishlist-btn {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: none;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      color: #f28b1a!important;
+    }
+    .wishlist-btn.active {
+      color: #e63946!important;
+    }
+    .price-new {
+      color: #f24b19!important;
+      font-weight: 700;
+      margin-right: 4px;
+    }
+    .price-old {
+      text-decoration: line-through;
+      color: #9b9b9b;
+      font-size: 0.9rem;
+    }
+    .rating-stars {
+      color: #ffc107;
+      font-size: 0.85rem;
+    }
+    .btn-add {
+      background: #f9b515;
+      border-radius: 999px;
+      border: none;
+      padding: 0.35rem 1.4rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: #fff;
+    }
+    .sort-select {
+      border-radius: 999px;
+    }
+    .offcanvas-header {
+      border-bottom: 1px solid #eee!important;
+    }
+    .cart-item-img {
+      width: 70px;
+      height: 70px;
+      object-fit: contain;
+      border-radius: 12px;
+      background: #f8f8f8;
+    }
+    .cart-qty-btn {
+      border: 1px solid #ddd!important;
+      border-radius: 50%;
+      width: 26px;
+      height: 26px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #fff;
+      font-size: 0.8rem;
+    }
+    .cart-total-bar {
+      border-top: 1px solid #eee;
+      padding-top: 0.8rem;
+    }
+    .btn-proceed {
+      background: #f9b515!important;
+      border: none;
+      border-radius: 0;
+      color: #fff!important;
+      font-weight: 600;
+      width: 100%;
+      padding: 0.9rem 1rem;
+    }
+    .step-pill {
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+    .step-pill span.circle {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      border: 2px solid #ccc!important;
+      display: inline-block;
+    }
+    .step-pill.active span.circle {
+      border-color: #f9b515!important;
+      background: #f9b515!important;
+    }
+.footer-luxe {
+      background-color: #11100d; /* dark brown/black */
+      color: #f5f5f5;
+      font-size: 0.9rem;
+    }
+
+    .footer-luxe .brand {
+      font-family: "Georgia", "Times New Roman", serif;
+      font-style: italic;
+      font-weight: 700;
+      font-size: 2rem;
+      color: #f7b500; /* golden yellow */
+      letter-spacing: 0.08em;
+    }
+
+    .footer-luxe p {
+      margin-bottom: 0.4rem;
+    }
+
+    .footer-luxe a {
+      color: #f5f5f5;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .footer-luxe a:hover {
+      text-decoration: underline;
+    }
+
+    .social-icons {
+      margin-top: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .social-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background-color: #0a0a0a;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 0.75rem;
+      color: #11100d;
+      font-size: 1.1rem;
+    }
+
+    .social-icon:last-child {
+      margin-right: 0;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid #2b2418;
+      margin-top: 1.5rem;
+      padding-top: 0.75rem;
+      font-size: 0.8rem;
+      color: #bfb7aa;
+    }
+
+    .footer-bottom a {
+      color: #bfb7aa;
+      text-decoration: none;
+      margin-left: 1.25rem;
+      font-size: 0.8rem;
+    }
+
+    
+    /* Make columns nicely spaced on smaller screens */
+    @media (max-width: 767.98px) {
+      .footer-luxe .nav-columns {
+        margin-top: 2rem;
+      }
+      .footer-bottom {
+        text-align: center;
+      }
+      .footer-bottom .text-end {
+        text-align: center !important;
+        margin-top: 0.5rem;
+      }
+    }
+
+   .hero-left-img {
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .hero-right {
+    background-color: #dfdfde;
+    padding: 3rem 1.5rem;
+  }
+
+  .coupon-box {
+    max-width: 350px;
+  }
+
+  .coupon-text {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    font-weight: 500;
+  }
+
+  .coupon-card {
+    background: #fff;
+    border: 2px dashed #444;
+    border-radius: 14px;
+    padding: 1rem;
+    cursor: pointer;
+    position: relative;
+    transition: 0.2s ease-in-out;
+  }
+
+  .coupon-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+  }
+
+  .coupon-scissor {
+    position: absolute;
+    top: -16px;
+    left: 12px;
+    font-size: 1.3rem;
+    padding: 0 6px;
+    border-radius: 50%;
+  }
+
+  .coupon-subtitle {
+    font-size: 0.9rem;
+    margin-bottom: 2px;
+    color: #666;
+  }
+
+  .coupon-code {
+    font-size: 1.3rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin: 0;
+  }
